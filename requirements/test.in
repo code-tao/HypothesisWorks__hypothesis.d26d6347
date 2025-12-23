@@ -1,0 +1,6 @@
+attrs
+sortedcontainers
+pexpect
+pytest
+pytest-xdist
+zipp==1.2.0  # later dropped support for 3.5; required via pytest via importlib-metadata
